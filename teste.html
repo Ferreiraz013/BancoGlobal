@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Currency Converter</title>
+    <link rel="stylesheet" href="teste.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🌎 Global Currency Converter</h1>
+        <p>Conectando moedas ao redor do mundo</p>
+    </header>
+
+    <main class="container">
+
+        <div class="box">
+            <label for="valor">Valor em Real (R$)</label>
+            <input type="text" id="valor" placeholder="Digite um valor">
+
+            <label for="moeda">Escolha a moeda</label>
+            <select id="moeda">
+                <option value="">Selecione</option>
+                <option value="usd">🇺🇸 Dólar</option>
+                <option value="eur">🇪🇺 Euro</option>
+                <option value="jpy">🇯🇵 Iene</option>
+            </select>
+
+            <div id="bandeira">
+                🌎
+            </div>
+
+            <button id="btnConverter">
+                Converter
+            </button>
+
+            <p id="mensagem"></p>
+
+            <div id="resultado">
+                Resultado aparecerá aqui
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        Desenvolvido por Luan Rodrigues © 2026
+    </footer>
+
+    <script src="teste.js"></script>
+</body>
+
+</html>
